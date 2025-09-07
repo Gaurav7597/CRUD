@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Search";
+}
+
+<h1>Search Voter </h1>
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Search">
+            <div>
+                Voter Name<input name="voterName" required />
+                <input type="submit" value="Search" class="btn btn-primary" />
+            </div>
+            @if (ViewBag.message == "found") { Html.RenderPartial("_VotersView", (List<Voter>)(ViewData["found"])); }
+            else
+            {
+                @Html.DisplayText("Record Not Found")
+            }
+        </form>
+    </div>
+
+    <div>
+        <a asp-action="Index">Back to List</a>
+    </div>
+</div>
+

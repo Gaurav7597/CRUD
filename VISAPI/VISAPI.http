@@ -1,0 +1,6 @@
+@VISAPI_HostAddress = http://localhost:5174
+
+GET {{VISAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
